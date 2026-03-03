@@ -1,17 +1,4 @@
-package br.com.ekan.testedev.mappers;
-
-import br.com.ekan.testedev.dtos.inputs.AtendimentoInput;
-import br.com.ekan.testedev.dtos.outputs.AtendimentoOutput;
-import br.com.ekan.testedev.entities.AtendimentoEntity;
-import br.com.ekan.testedev.entities.CidEntity;
-import br.com.ekan.testedev.entities.CondicaoEmbeddedEntity;
-import br.com.ekan.testedev.entities.PacienteEntity;
-import lombok.RequiredArgsConstructor;
-import org.springframework.stereotype.Component;
-
-import java.time.LocalDateTime;
-import java.util.List;
-import java.util.stream.Collectors;
+asdasdsd
 
 @Component
 @RequiredArgsConstructor
